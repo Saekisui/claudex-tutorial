@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .bill {
+    background: var(--white); border: 1px solid var(--line); border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(26,26,26,.05); padding: 30px 44px 26px;
+  }
+  .b-cap { display: flex; justify-content: space-between; font-size: 28px; color: var(--gray-soft); margin-bottom: 12px; }
+  .b-row {
+    display: flex; align-items: baseline; font-family: "SF Mono", Menlo, monospace;
+    font-size: 31px; color: var(--gray); padding: 8px 0;
+  }
+  .b-row .k { flex: 1; }
+  .b-row .n { width: 280px; text-align: right; color: var(--ink); }
+  .b-row .m { width: 220px; text-align: right; }
+  .b-total {
+    display: flex; font-family: "SF Mono", Menlo, monospace; font-size: 33px; font-weight: 800;
+    color: var(--ink); border-top: 1px solid var(--line); margin-top: 10px; padding-top: 14px;
+  }
+  .b-total .k { flex: 1; }
+</style></head><body>
+  <div class="tag"><span class="ico">📊</span>用量与计费 · P9</div>
+  <div class="gap-m"></div>
+  <h1 class="title">计费表<span class="hi">怎么看</span>？</h1>
+  <div class="gap-s"></div>
+  <div class="subtitle">两家上报的字段不一样，别生搬一张公式——先翻译成统一栏目，再对账。</div>
+  <div class="gap-m"></div>
+
+  <div class="card">
+    <div class="li"><span class="ic">🆕</span><div><b>新输入</b>：这一轮新算的。</div></div>
+    <div class="li"><span class="ic">♻️</span><div><b>缓存读取</b>：以前算过，这次白捡。</div></div>
+    <div class="li"><span class="ic">✍️</span><div><b>输出</b>：模型写出来的。</div></div>
+    <div class="li"><span class="ic">🧩</span><div><b>推理 token</b>：内部推理的用量，<span class="ink">不是</span>可见思维链。</div></div>
+  </div>
+  <div class="gap-m"></div>
+
+  <div class="bill">
+    <div class="b-cap"><span>示例 · Codex 一轮的账</span><span>GPT-5.6 Sol</span></div>
+    <div class="b-row"><span class="k">cache write</span><span class="n">2,215</span><span class="m">$0.0138</span></div>
+    <div class="b-row"><span class="k">cache read</span><span class="n">169,728</span><span class="m">$0.0849</span></div>
+    <div class="b-row"><span class="k">output</span><span class="n">467</span><span class="m">$0.0140</span></div>
+    <div class="b-total"><span class="k">合计</span><span>$0.1127</span></div>
+  </div>
+  <div class="gap-m"></div>
+
+  <div class="callout">
+    <div class="para" style="font-size:34px;">这张表只能叫<span class="hi">估算</span>：登录方式不同结算不同，价格也会变。<span class="ink">原始 usage 永远留底</span>，价格配置单独放一处。</div>
+  </div>
+
+  <div class="footer"><span class="pageno">09 / 13</span><span class="swipe">继续左滑 →</span></div>
+</body></html>

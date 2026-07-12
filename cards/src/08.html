@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  /* 模拟注入透视面板 */
+  .panel {
+    background: var(--white); border: 1px solid var(--line); border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(26,26,26,.06); overflow: hidden;
+  }
+  .p-head {
+    display: flex; align-items: center; gap: 20px;
+    padding: 26px 36px; border-bottom: 1px solid var(--line);
+  }
+  .p-title { font-size: 34px; font-weight: 900; color: var(--ink); }
+  .p-badge {
+    background: #2B2B2B; color: #fff; font-size: 25px; font-weight: 800;
+    letter-spacing: 2px; padding: 6px 18px; border-radius: 10px;
+    font-family: "SF Mono", Menlo, monospace;
+  }
+  .p-model { font-size: 29px; color: var(--gray); font-family: "SF Mono", Menlo, monospace; }
+  .p-close { margin-left: auto; font-size: 30px; color: var(--gray-soft); }
+  .p-chips {
+    display: flex; gap: 32px; padding: 18px 36px;
+    border-bottom: 1px solid var(--line);
+    font-size: 29px; color: var(--gray);
+  }
+  .p-chips b { color: var(--ink); font-weight: 700; }
+  .p-bill { padding: 22px 36px 18px; }
+  .b-cap { display: flex; justify-content: space-between; font-size: 28px; color: var(--gray-soft); margin-bottom: 10px; }
+  .b-row {
+    display: flex; align-items: baseline; font-family: "SF Mono", Menlo, monospace;
+    font-size: 30px; color: var(--gray); padding: 7px 0;
+  }
+  .b-row .k { flex: 1; }
+  .b-row .n { width: 280px; text-align: right; color: var(--ink); }
+  .b-row .m { width: 220px; text-align: right; }
+  .b-total {
+    display: flex; font-family: "SF Mono", Menlo, monospace; font-size: 32px; font-weight: 800;
+    color: var(--ink); border-top: 1px solid var(--line); margin-top: 10px; padding-top: 14px;
+  }
+  .b-total .k { flex: 1; }
+  .b-hit { font-size: 27px; color: var(--gray-soft); margin-top: 10px; }
+  .p-inj {
+    background: var(--beige); padding: 22px 36px 26px;
+    font-family: "SF Mono", Menlo, monospace; font-size: 26px;
+    color: var(--gray); line-height: 1.6; border-top: 1px solid var(--line);
+  }
+  .p-inj .u { color: var(--ink); font-weight: 700; }
+</style></head><body>
+  <div class="tag"><span class="ico">🔍</span>注入透视 · P8</div>
+  <div class="gap-m"></div>
+  <h1 class="title">回得不对时，<span class="hi">别猜</span></h1>
+  <div class="gap-s"></div>
+  <div class="subtitle">「没看到记忆？」「真切过去了吗？」——别问玄学，查底单。</div>
+  <div class="gap-m"></div>
+
+  <div class="panel">
+    <div class="p-head">
+      <span class="p-title">注入透视 · turn 42</span>
+      <span class="p-badge">CODEX</span>
+      <span class="p-model">5.6-sol</span>
+      <span class="p-close">✕</span>
+    </div>
+    <div class="p-chips">
+      <span>召回 <b>2</b></span><span>风格 <b>锚句</b></span><span>状态 <b>数据行</b></span><span>重建 <b>0</b></span><span><b>8.3s</b></span>
+    </div>
+    <div class="p-bill">
+      <div class="b-cap"><span>计费明细</span><span>GPT-5.6 Sol</span></div>
+      <div class="b-row"><span class="k">cache write</span><span class="n">2,215</span><span class="m">$0.0138</span></div>
+      <div class="b-row"><span class="k">cache read</span><span class="n">169,728</span><span class="m">$0.0849</span></div>
+      <div class="b-row"><span class="k">output</span><span class="n">467</span><span class="m">$0.0140</span></div>
+      <div class="b-total"><span class="k">合计</span><span>$0.1127</span></div>
+      <div class="b-hit">命中 99% · read 0.1× · write 1.25×（30m min）</div>
+    </div>
+    <div class="p-inj">
+      &lt;system-reminder&gt;Current time: 07/12/2026, 06:43 PM&lt;/system-reminder&gt;<br>
+      &lt;system-reminder&gt;注意保持行文风格（当前: default）&lt;/system-reminder&gt;<br>
+      <span class="u">今天有点累。</span>
+    </div>
+  </div>
+  <div class="gap-m"></div>
+
+  <div class="callout">
+    <div class="para" style="font-size:34px;">每轮存这样一张「快递底单」：引擎、模型、注入了什么、耗时、花费——<span class="hi">排错从凭感觉，变成查快递单。</span></div>
+  </div>
+
+  <div class="footer"><span class="pageno">08 / 13</span><span class="swipe">继续左滑 →</span></div>
+</body></html>
