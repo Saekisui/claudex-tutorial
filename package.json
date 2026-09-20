@@ -1,0 +1,6 @@
+{
+  "name": "claudex-gateway", "version": "0.1.0", "private": true, "type": "module",
+  "description": "A local dual-provider conversation gateway with durable history and normalized streaming",
+  "engines": {"node": ">=22.9"},
+  "scripts": {"start": "node --env-file-if-exists=.env src/server.js", "test": "node --test", "check:public": "node scripts/check-public.js"}
+}
