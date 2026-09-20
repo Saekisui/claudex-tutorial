@@ -8,7 +8,7 @@ Excluded: original system instructions, personal profiles, conversations, memory
 
 ## Git history boundary
 
-Removing a file from the current tree does **not** remove it from previous commits. This working branch retains the original tutorial repository's history; its old title, PDF and cards remain retrievable there. No remote history has been rewritten and no changes have been pushed.
+Removing a file from the current tree does **not** remove it from previous commits. This working branch retains the original tutorial repository's history; its old title, PDF and cards remain retrievable there. Publishing this branch updates the current tree; it does not rewrite remote history.
 
 If the hiring-facing repository must have no reference to the previous presentation, publish a new repository from a clean export of this tree, after review. A history rewrite of the existing repository is a separate operation and cannot remove third-party forks or copies.
 
